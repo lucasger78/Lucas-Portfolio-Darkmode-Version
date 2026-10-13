@@ -334,3 +334,28 @@ footer a:hover {
     padding-top: 40px !important;
     padding-bottom: 60px !important;
 }
+
+/* ── RESPONSIVE: LUCAS CONTI HEADER NAME ── */
+@media (max-width: 768px) {
+    .cyber-logo-lucas,
+    .cyber-logo-conti {
+        font-size: 70px !important;
+        letter-spacing: -1px;
+    }
+}
+
+@media (max-width: 480px) {
+    .cyber-logo-lucas,
+    .cyber-logo-conti {
+        font-size: 52px !important;
+        letter-spacing: -1px;
+    }
+}
+
+@media (max-width: 360px) {
+    .cyber-logo-lucas,
+    .cyber-logo-conti {
+        font-size: 42px !important;
+        letter-spacing: -1px;
+    }
+}
